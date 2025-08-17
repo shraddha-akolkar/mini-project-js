@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather app</title>
+  <style>
+    body{
+        background-color: #caf0f8;
+    }
+    h1{
+        text-align: center;
+        padding: 20px;
+        color: #003049;
+    }
+    .main{
+        width: 400px;
+        height: 200px;
+        box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #faf9f9;
+    }
+
+    form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
+  align-items: center;
+  gap: 15px; 
+}
+
+input {
+  padding: 10px;
+  width: 80%;
+  border: 1px solid #faf9f9;
+  border-radius: 6px;
+}
+
+#weather_container {
+    text-align: center;
+   box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 16px 0px, rgba(255, 255, 255, 0.8) -6px -2px 16px 0px;
+    max-width: 500px;
+    margin: 30px auto 0; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    background-color: #f8f7ff;
+         
+    
+}
+
+
+</style>
+</head>
+<body>
+    <h1>☁️ WEATHER DETAILS ☁️</h1>
+  <section>
+    <form onsubmit="fetchWeather(event)" class="main">
+      <input type="text" placeholder="City" name="City" required>
+      <input type="submit" value="Fetch Weather">
+    </form>
+    <div id="weather_container"></div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
+
